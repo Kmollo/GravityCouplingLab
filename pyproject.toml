@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gravity-coupling-lab"
+version = "0.1.0"
+description = "Simulation framework for detectability thresholds of hypothetical gravity-coupling reduction."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [
+  { name = "GravityCouplingLab Contributors" }
+]
+keywords = [
+  "computational physics",
+  "gravity",
+  "monte carlo",
+  "detectability",
+  "torsion balance",
+  "systematics"
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Topic :: Scientific/Engineering :: Physics"
+]
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "pillow>=10.0"
+]
+
+[project.urls]
+Repository = "https://github.com/Kmollo/GravityCouplingLab"
+
+[tool.setuptools]
+packages = ["gravity_lab"]

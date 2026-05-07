@@ -1,0 +1,2 @@
+campaign_id,target_coupling,repeats,false_positive_rate,interval_coverage_rate,pass_false_positive_gate,pass_coverage_gate,final_status,noise_std,trials_per_condition
+campaign_06_null_stress,1.0,2000,0.0025,0.997,True,True,PASS,1e-10,10000

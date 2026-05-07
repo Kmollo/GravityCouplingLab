@@ -1,0 +1,6 @@
+case_type,metric,value,pass_threshold,passed,n_trials,overall_passed
+injection,detection_rate,0.998,0.95,True,500,True
+injection,interval_coverage_rate,1.0,0.9,True,500,True
+injection,median_recovery_abs_error,9.450673350164251e-05,0.0002,True,500,True
+null,false_positive_rate,0.008,0.01,True,250,True
+systematic_impostor,clean_detection_rate,0.0,0.05,True,500,True

@@ -1,0 +1,7 @@
+name,family,m1_kg,m2_kg,r_m,noise_density_N_per_sqrtHz,integration_limit_s,maturity,notes
+default_tabletop_force_probe,tabletop_force,1.0,1.0,0.1,1e-10,86400,simulation_default,Baseline model used by early GravityCouplingLab experiments.
+improved_torsion_balance,torsion_balance,100.0,1.0,0.1,1e-13,604800,conceptual,Larger source mass and quieter force-equivalent readout.
+close_range_microforce,microforce,1.0,1.0,0.03,1e-14,86400,aspirational_tabletop,Short-distance force sensor goal case; surface-force rejection is critical.
+cryogenic_attonewton_microforce,microforce,1.0,1.0,0.03,5.6e-18,3600,published_sensitivity_anchor,"Uses attonewton force-resolution anchor as a sensitivity scenario, not as a complete experiment design."
+large_source_cavendish_style,source_mass_geometry,10000.0,1.0,1.0,1e-12,604800,large_infrastructure,Large source mass at a safer separation; engineering burden is dominated by mass handling and gradients.
+atom_gradiometer_equivalent,atom_gradiometer,1000.0,1.0,0.5,3.92266e-08,604800,converted_reference,Acceleration sensitivity converted to force on 1 kg; not optimized for this tabletop force model.

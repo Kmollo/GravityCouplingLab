@@ -1,0 +1,2 @@
+minimum_detectable_reduction_in_boundary_sweep,largest_failed_reduction_in_boundary_sweep,campaigns_go_with_controls,campaigns_no_go,null_stress_false_positive_rate,validation_overall_passed
+0.00095,0.0009,2,3,0.0025,True

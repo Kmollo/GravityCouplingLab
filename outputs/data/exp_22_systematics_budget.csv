@@ -1,0 +1,29 @@
+concept,target_coupling,systematic,allowed_force_equiv_N,allowed_parameter_error,parameter_unit,rationale,selected_concept_power_at_limit,selected_concept_required_time_s
+improved_torsion_balance,0.999999,calibration_bias,6.674300000716405e-14,1.0000000001073381e-07,relative scale,Calibration bias should be well below the target force difference.,1.0,2
+improved_torsion_balance,0.999999,distance_error,6.674300000716405e-14,5.000000000536691e-09,m,"Newtonian force scales as r^-2, so small distance errors map directly into force bias.",1.0,2
+improved_torsion_balance,0.999999,source_mass_error,6.674300000716405e-14,1.0000000001073381e-07,relative mass,Source mass uncertainty maps linearly into expected gravitational force.,1.0,2
+improved_torsion_balance,0.999999,thermal_drift_force,6.674300000716405e-14,6.674300000716405e-14,N,Thermal drift must not create active-control force offsets comparable to the signal.,1.0,2
+improved_torsion_balance,0.999999,vibration_force,6.674300000716405e-14,6.674300000716405e-14,N,Vibration pickup must remain below the allocated force-equivalent budget.,1.0,2
+improved_torsion_balance,0.999999,electrostatic_force,6.674300000716405e-14,6.674300000716405e-14,N,Electrostatic contamination can dominate gravity-like force signals.,1.0,2
+improved_torsion_balance,0.999999,magnetic_force,6.674300000716405e-14,6.674300000716405e-14,N,Magnetic contamination must be treated as a false-force channel.,1.0,2
+improved_torsion_balance,0.9999,calibration_bias,6.6742999999964275e-12,9.99999999999465e-06,relative scale,Calibration bias should be well below the target force difference.,1.0,2
+improved_torsion_balance,0.9999,distance_error,6.6742999999964275e-12,4.999999999997325e-07,m,"Newtonian force scales as r^-2, so small distance errors map directly into force bias.",1.0,2
+improved_torsion_balance,0.9999,source_mass_error,6.6742999999964275e-12,9.99999999999465e-06,relative mass,Source mass uncertainty maps linearly into expected gravitational force.,1.0,2
+improved_torsion_balance,0.9999,thermal_drift_force,6.6742999999964275e-12,6.6742999999964275e-12,N,Thermal drift must not create active-control force offsets comparable to the signal.,1.0,2
+improved_torsion_balance,0.9999,vibration_force,6.6742999999964275e-12,6.6742999999964275e-12,N,Vibration pickup must remain below the allocated force-equivalent budget.,1.0,2
+improved_torsion_balance,0.9999,electrostatic_force,6.6742999999964275e-12,6.6742999999964275e-12,N,Electrostatic contamination can dominate gravity-like force signals.,1.0,2
+improved_torsion_balance,0.9999,magnetic_force,6.6742999999964275e-12,6.6742999999964275e-12,N,Magnetic contamination must be treated as a false-force channel.,1.0,2
+default_tabletop_force_probe,0.999,calibration_bias,6.674300000000067e-13,0.00010000000000000102,relative scale,Calibration bias should be well below the target force difference.,1.0,7999
+default_tabletop_force_probe,0.999,distance_error,6.674300000000067e-13,5.000000000000051e-06,m,"Newtonian force scales as r^-2, so small distance errors map directly into force bias.",1.0,7999
+default_tabletop_force_probe,0.999,source_mass_error,6.674300000000067e-13,0.00010000000000000102,relative mass,Source mass uncertainty maps linearly into expected gravitational force.,1.0,7999
+default_tabletop_force_probe,0.999,thermal_drift_force,6.674300000000067e-13,6.674300000000067e-13,N,Thermal drift must not create active-control force offsets comparable to the signal.,1.0,7999
+default_tabletop_force_probe,0.999,vibration_force,6.674300000000067e-13,6.674300000000067e-13,N,Vibration pickup must remain below the allocated force-equivalent budget.,1.0,7999
+default_tabletop_force_probe,0.999,electrostatic_force,6.674300000000067e-13,6.674300000000067e-13,N,Electrostatic contamination can dominate gravity-like force signals.,1.0,7999
+default_tabletop_force_probe,0.999,magnetic_force,6.674300000000067e-13,6.674300000000067e-13,N,Magnetic contamination must be treated as a false-force channel.,1.0,7999
+default_tabletop_force_probe,0.99,calibration_bias,6.674299999999984e-12,0.0009999999999999979,relative scale,Calibration bias should be well below the target force difference.,1.0,80
+default_tabletop_force_probe,0.99,distance_error,6.674299999999984e-12,4.9999999999999894e-05,m,"Newtonian force scales as r^-2, so small distance errors map directly into force bias.",1.0,80
+default_tabletop_force_probe,0.99,source_mass_error,6.674299999999984e-12,0.0009999999999999979,relative mass,Source mass uncertainty maps linearly into expected gravitational force.,1.0,80
+default_tabletop_force_probe,0.99,thermal_drift_force,6.674299999999984e-12,6.674299999999984e-12,N,Thermal drift must not create active-control force offsets comparable to the signal.,1.0,80
+default_tabletop_force_probe,0.99,vibration_force,6.674299999999984e-12,6.674299999999984e-12,N,Vibration pickup must remain below the allocated force-equivalent budget.,1.0,80
+default_tabletop_force_probe,0.99,electrostatic_force,6.674299999999984e-12,6.674299999999984e-12,N,Electrostatic contamination can dominate gravity-like force signals.,1.0,80
+default_tabletop_force_probe,0.99,magnetic_force,6.674299999999984e-12,6.674299999999984e-12,N,Magnetic contamination must be treated as a false-force channel.,1.0,80

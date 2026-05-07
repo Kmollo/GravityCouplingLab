@@ -1,0 +1,5 @@
+sensor,quantity,noise_density,unit,notes,source,url
+default_force_probe,force,1e-10,N/sqrt(Hz),Default simulation force noise treated as a 1 Hz-equivalent reference.,GravityCouplingLab default assumption,
+precision_force_probe_goal,force,1e-14,N/sqrt(Hz),A planning-level aspirational force sensitivity scenario.,Model scenario,
+cryogenic_attonewton_cantilever,force,5.6e-18,N/sqrt(Hz),Published cryogenic vacuum cantilever force-resolution anchor.,"Stowe et al., Applied Physics Letters, IBM Research page",https://research.ibm.com/publications/attonewton-force-detection-using-ultrathin-silicon-cantilevers
+atom_gradiometer_equiv_1kg,equivalent_force_on_1kg,3.92266e-08,N/sqrt(Hz),Converted from 4e-9 g/sqrt(Hz) differential acceleration sensitivity for a 1 kg test mass.,"McGuirk et al., Sensitive Absolute Gravity Gradiometry Using Atom Interferometry",https://arxiv.org/abs/physics/0105088

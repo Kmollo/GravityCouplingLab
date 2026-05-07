@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use GravityCouplingLab, please cite the archived release and the software repository."
+title: "GravityCouplingLab: A Reproducible Simulation Framework for Detectability Thresholds of Hypothetical Gravity-Coupling Reduction"
+version: "0.1.0"
+date-released: 2026-05-07
+authors:
+  - name: "GravityCouplingLab Contributors"
+abstract: "GravityCouplingLab is a Python simulation framework for estimating detectability thresholds for a hypothetical Newtonian gravity-coupling reduction factor under explicit noise, validation, campaign, and systematics assumptions. It is a simulation and planning tool, not evidence for anti-gravity, gravitational shielding, or new physics."
+keywords:
+  - "computational physics"
+  - "gravity"
+  - "Monte Carlo simulation"
+  - "detectability"
+  - "torsion balance"
+  - "systematics"
+license: "MIT"
+repository-code: "https://github.com/Kmollo/GravityCouplingLab"
+preferred-citation:
+  type: software
+  title: "GravityCouplingLab: A Reproducible Simulation Framework for Detectability Thresholds of Hypothetical Gravity-Coupling Reduction"
+  authors:
+    - name: "GravityCouplingLab Contributors"
+  version: "0.1.0"
+  date-released: 2026-05-07
+  license: "MIT"
+  repository-code: "https://github.com/Kmollo/GravityCouplingLab"

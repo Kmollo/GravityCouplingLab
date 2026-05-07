@@ -1,0 +1,11 @@
+experiment,headline_metric,value,detail
+09 sensor benchmark,best C=0.999999 detection probability,1.0,cryogenic_attonewton_cantilever at 3 s
+10 tiny-C requirements,least demanding noise for C=0.999999 SNR=5,1.3348599999657428e-09,"m1=10000.0 kg, r=0.01 m"
+11 geometry optimizer,best feasible SNR for C=0.999999,0.05005018921284011,"m1=7.5e+04 kg, r=1 m"
+12 systematic masquerade,smallest spurious fraction with >=80% false detection,0.0006309573444801943,active-only systematic offset
+13 blind protocol,C=0.99 blind detection rate,1.0,label-shuffled simulated trials
+14 modulation protocol,alternating detection probability at maximum drift,0.1,drift_scale=10.0
+15 non-Gaussian noise,C=0.99 detection under 1% outliers,1.0,heavy outlier model
+16 multi-setup inference,combined SE for C=0.999999,2.6532745666901276e-13,inverse-variance combined setups
+17 control-channel correction,error reduction at maximum monitor shift,78.37513902867224,raw error divided by corrected error
+18 replication meta-analysis,C=0.9999 detection with zero lab bias,1.0,five simulated independent labs

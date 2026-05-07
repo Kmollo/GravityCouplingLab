@@ -1,0 +1,10 @@
+noise_model,coupling,detection_probability,median_p_value,repeats
+gaussian,1.0,0.0375,0.5120330886558475,80
+gaussian,0.9999,0.0625,0.4444342687578079,80
+gaussian,0.99,1.0,0.0,80
+student_t_df3,1.0,0.05,0.47034193060425766,80
+student_t_df3,0.9999,0.1,0.4345748188093781,80
+student_t_df3,0.99,1.0,0.0,80
+one_percent_outliers,1.0,0.0625,0.4423493226863071,80
+one_percent_outliers,0.9999,0.0625,0.5335618912997611,80
+one_percent_outliers,0.99,1.0,1.52808021485512e-97,80
